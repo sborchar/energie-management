@@ -1,4 +1,7 @@
-Energie Management V8.3
+ENERGIE MANAGEMENT V8.4
+
+V8.4 = V8.2-Funktionsumfang + Jahresvergleich aus V8.3.
 Admin-Passwort: EnergieV8.2
-Neu: Jahresvergleich 2021-2026 mit Trend, Vorjahresänderung und Veränderung seit 2021. 2026 wird als Teiljahr ausgewiesen.
-Für GitHub Pages alle Dateien des Ordners hochladen und alte App-Dateien ersetzen.
+
+GitHub Pages: alle Dateien aus diesem Ordner hochladen und bestehende Dateien ersetzen.
+Nach Veröffentlichung einmal vollständig neu laden.
